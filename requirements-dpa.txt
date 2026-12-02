@@ -1,0 +1,7 @@
+# Osobne srodowisko tylko dla metody SOTA DPA (dadapy wymaga numpy<2 i kompilatora C na Windows).
+# Wyniki DPA w results/ zostaly policzone w takim srodowisku (Linux, Python 3.13).
+numpy==1.26.4
+scipy==1.14.1
+scikit-learn==1.6.1
+pandas==2.2.3
+dadapy==0.3.1

@@ -1,0 +1,21 @@
+Friedman chi2=28.638, p=0.0179, metody=16, zbiory=7
+Nemenyi CD (alpha=0.05) = 8.719
+
+Srednie rangi (ARI):
+method
+Lumbermark          4.71
+GMM+filter          4.86
+K-SCAN+             6.43
+K-SCAN              7.00
+rho-DBSCAN          7.14
+DBSCAN              7.29
+GMM                 7.29
+K-Means+filter      7.86
+DPA                 8.86
+DBSCAN++            9.14
+BIRCH               9.14
+K-Means             9.57
+Spectral            9.57
+MiniBatchKMeans    11.14
+HDBSCAN            11.86
+OPTICS             14.14
