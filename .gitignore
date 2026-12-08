@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+data/
+dpa_parts/
+external/dbscanpp/build/
+external/dbscanpp/*.cpp
+external/dbscanpp/*.so
+external/dbscanpp/*.pyd
+results/figures/*.pdf
